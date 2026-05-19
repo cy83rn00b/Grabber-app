@@ -1,0 +1,8 @@
+{
+  "name": "Grabber",
+  "description": "Media link downloader redesigned with a nano banana aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
