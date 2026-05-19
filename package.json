@@ -14,7 +14,8 @@
     "lint": "tsc --noEmit",
     "electron:dev": "vite --port=3000",
     "electron:build": "vite build && electron-builder",
-    "electron:preview": "vite build && electron ."
+    "electron:preview": "vite build && electron .",
+    "release": "vite build && electron-builder --publish always"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.14",
